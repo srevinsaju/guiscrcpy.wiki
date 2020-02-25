@@ -32,5 +32,6 @@ fi
 "
 >> ~/.bashrc
 ```
+Code provided by [@tukusejssirs](https://github.com/tukusejssirs)
 
 > NOTE: Use sudo wisely, unless you have a proper reason to install `guiscrcpy` system-wide, DO NOT do it.
